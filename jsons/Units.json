@@ -3,7 +3,7 @@
     "name": "Settler",
     "uniques": [
       "Limited to [1] per Civilization",
-      "Cannot be trained <starting from the [Industrial era]>",
+      "Cannot be trained <when number of [Cities] is more than [6]>",
       "Founds a new city <when number of [Cities] is [0]>",
       "Founds a new city <in [Fresh Water] tiles> <within [10] tiles of a [Friendly]>",
       "Founds a new city <in [Coastal] tiles> <within [2] tiles of a [Resource]> <within [10] tiles of a [Friendly]>",
