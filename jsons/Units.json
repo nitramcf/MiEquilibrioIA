@@ -3,6 +3,8 @@
   {
     "name": "Settler",
     "unitType": "Civilian",
+    "movement": 2,
+    "cost": 106,
     "uniques": [
       "Limited to [1] per Civilization",
       "Cannot be trained <when number of [your] Cities is more than [5]>",
